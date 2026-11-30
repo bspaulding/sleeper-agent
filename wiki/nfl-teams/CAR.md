@@ -1,6 +1,6 @@
 ---
 team_code: CAR
-last_researched: '2026-11-25'
+last_researched: '2026-11-30'
 ---
 
 ## News
