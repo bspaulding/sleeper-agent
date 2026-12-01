@@ -3,7 +3,7 @@ sleeper_id: '13294'
 name: Makai Lemon
 position: WR
 nfl_team: PHI
-last_researched: '2026-11-23'
+last_researched: '2026-12-01'
 ---
 
 ## News

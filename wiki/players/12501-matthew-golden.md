@@ -3,7 +3,7 @@ sleeper_id: '12501'
 name: Matthew Golden
 position: WR
 nfl_team: GB
-last_researched: '2026-11-23'
+last_researched: '2026-12-01'
 ---
 
 ## News

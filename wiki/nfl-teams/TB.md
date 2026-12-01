@@ -1,6 +1,6 @@
 ---
 team_code: TB
-last_researched: '2026-11-30'
+last_researched: '2026-12-01'
 ---
 
 ## News

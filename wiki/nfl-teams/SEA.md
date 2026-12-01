@@ -1,6 +1,6 @@
 ---
 team_code: SEA
-last_researched: '2026-11-30'
+last_researched: '2026-12-01'
 ---
 
 ## News

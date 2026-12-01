@@ -3,7 +3,7 @@ sleeper_id: '10218'
 name: Xavier Hutchinson
 position: WR
 nfl_team: HOU
-last_researched: '2026-08-29'
+last_researched: '2026-12-01'
 ---
 
 ## News

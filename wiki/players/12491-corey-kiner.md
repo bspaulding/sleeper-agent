@@ -3,7 +3,7 @@ sleeper_id: '12491'
 name: Corey Kiner
 position: RB
 nfl_team: NE
-last_researched: '2026-11-23'
+last_researched: '2026-12-01'
 ---
 
 ## News
