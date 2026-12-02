@@ -1,6 +1,6 @@
 ---
 team_code: CHI
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News
