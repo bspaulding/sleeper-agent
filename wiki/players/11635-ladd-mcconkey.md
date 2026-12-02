@@ -3,7 +3,7 @@ sleeper_id: '11635'
 name: Ladd McConkey
 position: WR
 nfl_team: LAC
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

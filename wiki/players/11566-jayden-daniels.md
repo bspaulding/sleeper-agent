@@ -3,7 +3,7 @@ sleeper_id: '11566'
 name: Jayden Daniels
 position: QB
 nfl_team: WAS
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

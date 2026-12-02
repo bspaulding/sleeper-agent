@@ -3,7 +3,7 @@ sleeper_id: '10219'
 name: Chris Rodriguez
 position: RB
 nfl_team: JAX
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

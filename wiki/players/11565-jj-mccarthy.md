@@ -3,7 +3,7 @@ sleeper_id: '11565'
 name: J.J. McCarthy
 position: QB
 nfl_team: MIN
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

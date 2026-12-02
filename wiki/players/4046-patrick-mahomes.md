@@ -3,7 +3,7 @@ sleeper_id: '4046'
 name: Patrick Mahomes
 position: QB
 nfl_team: KC
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

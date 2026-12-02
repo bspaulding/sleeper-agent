@@ -3,7 +3,7 @@ sleeper_id: '10229'
 name: Rashee Rice
 position: WR
 nfl_team: KC
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

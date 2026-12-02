@@ -3,7 +3,7 @@ sleeper_id: '12490'
 name: Bhayshul Tuten
 position: RB
 nfl_team: JAX
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

@@ -3,7 +3,7 @@ sleeper_id: '11560'
 name: Caleb Williams
 position: QB
 nfl_team: CHI
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News
