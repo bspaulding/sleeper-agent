@@ -3,7 +3,7 @@ sleeper_id: '5022'
 name: Dallas Goedert
 position: TE
 nfl_team: PHI
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

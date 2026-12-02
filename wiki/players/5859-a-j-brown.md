@@ -3,7 +3,7 @@ sleeper_id: '5859'
 name: A.J. Brown
 position: WR
 nfl_team: NE
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

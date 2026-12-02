@@ -3,7 +3,7 @@ sleeper_id: '8134'
 name: Khalil Shakir
 position: WR
 nfl_team: BUF
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News

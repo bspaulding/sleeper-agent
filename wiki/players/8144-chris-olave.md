@@ -3,7 +3,7 @@ sleeper_id: '8144'
 name: Chris Olave
 position: WR
 nfl_team: 'NO'
-last_researched: '2026-12-01'
+last_researched: '2026-12-02'
 ---
 
 ## News
