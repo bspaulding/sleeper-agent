@@ -3,7 +3,7 @@ sleeper_id: '5947'
 name: Jakobi Meyers
 position: WR
 nfl_team: JAX
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News

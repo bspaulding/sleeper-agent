@@ -3,10 +3,11 @@ sleeper_id: '7547'
 name: Amon-Ra St. Brown
 position: WR
 nfl_team: DET
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-11 [injury] Managing a recurring ankle issue through late Oct/early Nov (DNP 10/28, limited again 11/5) but has not missed a game over it — active and remains Detroit's clear WR1 target hog. Re-confirming this to future sweeps: searches on this player keep surfacing a 2025 Thanksgiving-vs-Packers low-ankle-sprain story that is NOT current; verify article dates carefully. ([NBC Sports](https://www.nbcsports.com/fantasy/football/player-news/2026-10-28/st-brown-ankle-held-out-of-wednesdays-practice), [RotoBaller](https://www.rotoballer.com/player-news/amon-ra-st-brown-limited-again-in-thursdays-practice-ttwentyman/1985046))
 - 2026-11-15 [injury] Questionable for the Week 10 game vs. New England (rib) — a new, minor issue; notably he's active and playing at all, which closes the loop on the Sept 28 IR note below (he's been well off IR for some time but this page hadn't logged the return) ([NFL.com injury report](https://www.nfl.com/)).
 - 2026-09-28 [injury] Confirmed still on IR (wrist fracture, 8-10 week recovery window) as of this sweep — realistic return target remains Week 5-7. Jameson Williams, Jahmyr Gibbs and Sam LaPorta continue to absorb the added target share in his absence. ([Yahoo Sports](https://sports.yahoo.com/articles/amon-ra-st-brown-injury-152305807.html))
 - 2026-09-07 [injury] News-sweep check: limited in an August 2026 camp practice with a knee issue, no confirmed severity/timeline reported. Note for future sweeps: searches for this player surface a lot of date-scoping-trap contamination — an "ankle injury vs. Packers, Week 13, Thanksgiving" storyline and a joint-practice-with-Jaguars injury report are confirmed **2025-11/2025-10 and 2023-08** articles respectively, not current; verified via direct article-date fetch before excluding. No current-camp injury beyond the minor knee note above. ([ESPN Lions camp tracker](https://www.espn.com/nfl/story/_/id/49419620/detroit-lions-training-camp-2026-intel-updates))

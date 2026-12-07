@@ -3,7 +3,7 @@ sleeper_id: '9758'
 name: C.J. Stroud
 position: QB
 nfl_team: HOU
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News

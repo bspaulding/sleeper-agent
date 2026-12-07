@@ -1,9 +1,10 @@
 ---
 team_code: PHI
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-12-04 [injury] Week 13 injury report (vs. Cardinals): DeVonta Smith listed Questionable after a big game at Dallas on Thanksgiving left him beaten up; Saquon Barkley a full practice participant Friday with no game designation. See their pages. ([Philadelphia Inquirer](https://www.inquirer.com/eagles/week-13-injury-report-devonta-smith-saquon-barkley-20261204.html))
 - 2026-11-16 [injury] DeVonta Smith's hamstring has lingered since Week 6 with no clear return date; still showing Out live as of this sweep (Week 11). See his page.
 - 2026-10-26 [injury] Lost 38-21 to DAL on MNF (5th straight loss), short-handed: Hurts (clots, likely season-long), DeVonta Smith, Dontayvion Wicks out; Barkley left with back injury; Covey (knee) out — see player pages ([NFL.com](https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-oct-26), [ESPN recap](https://www.espn.com/nfl/recap?gameId=401873009))
 - 2026-10-11 [injury] Week 5 pregame (London vs JAX): Saquon Barkley (hamstring), DeVonta Smith (hamstring) and Marquise Brown (ankle) listed OUT; Darius Cooper expected to see an expanded WR role (waiver-trending add, role likely shrinks when starters return). Outcome of game not verified in this pass ([CBS Sports](https://www.cbssports.com/nfl/news/nfl-week-5-injury-report-eagles-saquon-barkley-devonta-smith-out/))

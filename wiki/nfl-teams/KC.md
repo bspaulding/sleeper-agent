@@ -1,9 +1,11 @@
 ---
 team_code: KC
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-12-04 [depth-chart] Kenneth Walker III back from a 3-game groin absence, started the Week 13 win over the Rams (17-10); Emmett Johnson reverts to backup. See both players' pages.
+- 2026-11-10 [transaction] Acquired WR Josh Downs from IND just ahead of the trade deadline (gave up 2027 4th/5th-round picks) to address a league-low WR receiving-yards/game mark; part of a broader Colts sell-off (also moved Quenton Nelson, DeForest Buckner, Keenan Allen). See his page. ([NFL.com](https://www.nfl.com/news/josh-downs-chiefs-colts-trade))
 - 2026-11-08 [injury] Beat the Jets 35-12 in Week 9 (Nov 8) but banged up two offensive weapons: Patrick Mahomes hurt his throwing elbow on a strip-sack (MRI clean, day-to-day, expected to play Week 10 vs. Atlanta) and Xavier Worthy suffered a hamstring injury that puts him at greater risk of missing that game. See both players' pages. ([AJC](https://www.ajc.com/news/2026/11/reid-patrick-mahomes-day-to-day-after-hurting-throwing-elbow-in-lopsided-win-over-the-jets/), [EssentiallySports](https://www.essentiallysports.com/nfl-active-news-chiefs-chiefs-injury-report-andy-reid-shares-grim-wr-update-after-patrick-mahomes-suffers-double-loss-rashee-rice-xavier-worthy))
 - 2026-09-15 [depth-chart] Result: won the MNF opener over Denver 31-10, powered by free-agent RB Kenneth Walker III's career-high 191 all-purpose yards/2 TDs on 26 touches — a strong early confirmation of his projected workhorse role. Rice and Worthy were both healthy but low-volume (2 and 6 targets respectively) as the run-heavy game script capped the passing game — see individual player pages ([ESPN](https://www.espn.com/nfl/story/_/id/49944600/2026-nfl-week-1-kansas-city-chiefs-denver-broncos-kenneth-walker-patrick-mahomes)).
 - 2026-09-14 [depth-chart] Chiefs' Week 1 game at Denver is tonight (Sept 14), the last game of the opening week — no result yet as of this sweep. Rashee Rice and Xavier Worthy are both reported healthy and available entering the game; a widely-surfaced "Worthy shoulder injury" story is dated to the 2025 opener vs. the Chargers, not current — flagging to avoid the date-scoping trap ([NFL.com](https://www.nfl.com/news/chiefs-wr-xavier-worthy-shoulder-ruled-out-vs-chargers-on-friday-night)).

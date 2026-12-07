@@ -2,11 +2,13 @@
 sleeper_id: '1479'
 name: Keenan Allen
 position: WR
-nfl_team: IND
-last_researched: '2026-12-02'
+nfl_team: SF
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-12-07 [transaction] Wiki `nfl_team` corrected from IND to SF — traded to San Francisco at the Nov 10, 2026 deadline (Colts received a conditional 2027 6th); this page hadn't been updated since the trade ([AP via NY1](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/10/the-49ers-acquire-wr-keenan-allen-from-the-colts-ap-source-says)).
+- 2026-12-07 [depth-chart] Role has shrunk steadily since joining SF: targets fell 7→4→3→2 across his first four games (per a Nov 30 RotoBaller note and a Week 12 box score, 2 tgt/13 yds in the win over Seattle) — now a clear WR4/5 in the Niners' pecking order behind Mike Evans/Deebo Samuel/Christian Kirk rather than the Week 10 plug-in starter he was initially expected to be ([RotoBaller](https://www.rotoballer.com/?p=2008400)).
 - 2026-09-23 [transaction] Formally charged 2026-09-15 with two misdemeanors (DWI, and BAC ≥0.15) stemming from the Aug 30 arrest; posted a $500 cash bond, waived his initial hearing, and has an attorney conference set for Oct 26. No NFL/team discipline handed down yet, but a first-time DUI typically draws a 3-game suspension under the CBA — worth a follow-up check as the Oct 26 date approaches ([EssentiallySports](https://www.essentiallysports.com/nfl-active-news-colts-major-blow-for-colts-as-wr-keenan-allen-formally-charged-in-dui-case/)).
 - 2026-09-22 [depth-chart] Remains Indianapolis' clear starting WR1 with no new injury; WR2 Alec Pierce (heel) is now on IR, funneling more early-season target competition through Allen and Ashton Dulin. ([ESPN](https://www.espn.com/nfl/story/_/id/49995377/colts-rule-alec-pierce-left-heel-injury-vs-chiefs))
 - 2026-09-13 [transaction] Played in the Week 1 opener vs. Baltimore as expected despite the pending DWI case (caught Daniel Jones' first completion of the season) — no team/NFL discipline reported yet. His Sept 16 court date falls just three days after the opener — worth a follow-up check after that date ([ESPN](https://www.espn.com/nfl/story/_/id/49771289/colts-wr-keenan-allen-arrested-drunk-driving-charges)).

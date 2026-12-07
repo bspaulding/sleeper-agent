@@ -3,7 +3,7 @@ sleeper_id: '12522'
 name: Cam Ward
 position: QB
 nfl_team: TEN
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News

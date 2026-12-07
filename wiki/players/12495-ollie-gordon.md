@@ -3,10 +3,11 @@ sleeper_id: '12495'
 name: Ollie Gordon
 position: RB
 nfl_team: MIA
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-12 [depth-chart] Fully entrenched as Miami's lead back — 16 carries/65 yards in the Week 12 loss to the Jets, projected to stay in the RB2 fantasy range into Week 13 vs. Denver; no competition from Jaylen Wright materialized this deep into Achane's season-ending absence ([RotoBaller](https://www.rotoballer.com/?p=2007802)).
 - 2026-09-28 [injury] Achane's knee diagnosed as a torn ACL (season over, to IR); Gordon played 84% of Wk3 snaps (17 car/41 yds + TD, 3 rec) with Jaylen Wright (neck/foot) inactive. HC Hafley: RBs "going to have their roles" — Wright may reclaim early-down work when healthy. ([RotoStreetJournal](https://www.rotostreetjournal.com/2026/09/28/ollie-gordon-or-jaylen-wright-which-dolphins-rb-to-target-on-the-fantasy-week-4-waiver-wire/))
 - 2026-09-28 [depth-chart] Stepped in for De'Von Achane (knee, exited Wk3 vs. KC in the 1st
   quarter — see `wiki/nfl-teams/MIA.md`) and posted 37 yards + a TD before himself battling

@@ -3,7 +3,7 @@ sleeper_id: '11624'
 name: Xavier Worthy
 position: WR
 nfl_team: KC
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News

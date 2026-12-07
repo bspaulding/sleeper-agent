@@ -3,7 +3,7 @@ sleeper_id: '8126'
 name: Wan'Dale Robinson
 position: WR
 nfl_team: TEN
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News

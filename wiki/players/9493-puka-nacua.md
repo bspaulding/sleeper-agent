@@ -3,10 +3,12 @@ sleeper_id: '9493'
 name: Puka Nacua
 position: WR
 nfl_team: LAR
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-11-19 [transaction] NFL suspended Nacua 3 games for a personal-conduct-policy violation (alleged biting incident at an LA club; civil suit pending, denied by Nacua), eligible for reinstatement Dec 14 — runs concurrently with his IR stint so costs no extra games on the field ([NFL.com](https://nfl.com/news/puka-nacua-suspension-rams-nfl), [TSN](https://www.tsn.ca/nfl/article/injured-rams-wr-nacua-suspended-three-games/)).
+- 2026-11-17 [injury] Had knee surgery (MCL, per Rams/McVay) with an estimated 4-5 month recovery — HC Sean McVay says he's "likely out for the season"; door left open for a return only in the event of a deep playoff run, but team is "not expecting" it given his contract year ([SI Rams](https://www.si.com/nfl/rams/onsi/rams-puka-nacua-out-season-knee-surgery)).
 - 2026-11-18 [injury] Return-timeline reporting is inconsistent post-IR: one outlet projects a possible Week 14-15 return, while the Rams' 4-games-minimum math (excluding their Week 11 bye) points closer to late November; no single date confirmed yet ([Spectrum News 1](https://spectrumnews1.com/ca/la/sports/2026/11/13/wr-puka-nacua-goes-on-injured-reserve-for-rams)).
 - 2026-11-09 [injury] New injury (not the Sept groin issue) — hurt on the final offensive snap of the Nov 8 win at Washington, suffering MCL/PCL sprains plus turf toe in his right knee. McVay expects to place him on IR, with the team believing it will cost at least a month (would span the Cardinals/Packers/Chiefs/49ers games); live Sleeper status now confirms IR. Davante Adams is also already on IR, leaving the Rams thin at WR — McVay says they'll look to add depth. ([Boston25](https://www.boston25news.com/sports/rams-receiver-puka/SJLLPGI4744YHESA5QJQXSG4AI/?outputType=amp), [TheRams.com](https://www.therams.com/news/rams-injury-updates-puka-nacua-likely-going-on-injured-reserve-after-sustaining-mcl-pcl-sprain-and-turf-toe-against-commanders-latest-on-steve-avila-and-trent-mcduffie))
 - 2026-09-25 [injury] Now diagnosed as primarily a groin injury (not just hip soreness) — officially doubtful for the Week 3 road game at Denver. Team optimistic he could return as soon as Week 4 vs. Philadelphia if there's no setback; surgery not currently expected. ([Bleacher Report](https://bleacherreport.com/articles/25501963-puka-nacua-injury-update-new-timeline-return-rams-after-missing-week-2-vs-giants))

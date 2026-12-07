@@ -1,9 +1,10 @@
 ---
 team_code: CAR
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-12 [depth-chart] Chuba Hubbard has settled in as the clear bell-cow back (~25 touches/game over 6 games since the bye) — see his page. Tetairoa McMillan cleared his minor foot/ankle issues with no Week 12/13 designation. Bryce Young has not missed a snap to injury since the Week 3 scare noted below ([Rotowire](https://www.rotowire.com/football/headlines/chuba-hubbard-injury-lands-on-ir-593182), [Panthers.com](https://www.panthers.com/news/week-12-saturday-injury-report-two-ruled-out-for-bucs-game-tetairoa-mcmillan-cleared)).
 - 2026-09-28 [injury] S Jaycee Horn (quad) out indefinitely, heading to IR; WR Jalen Coker (quad strain) questionable for Week 4; Panthers on bye Week 5 ([NFL.com roundup](https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-sept-28))
 - 2026-09-27 [injury] QB Bryce Young suffered an unspecified lower-body injury in the Week 3 loss at Cleveland but finished the game; WR Jalen Coker (quad, also nursing an ankle issue) did not return after leading the team with 16 catches/204 yds/18 targets/2 TDs through 2 games. See both players' pages. ([WBTV](https://www.wbtv.com/2026/09/28/bryce-young-has-lower-body-injury-doesnt-blame-it-panthers-loss-browns/), [Heavy](https://heavy.com/sports/nfl/carolina-panthers/jalen-coker-injury-update-bad-news-panthers-wr-depth-chart/))
 - 2026-09-20 [injury] Jonathon Brooks exited the Wk2 win over Atlanta early with a groin re-aggravation, day-to-day — a possible bump to Chuba Hubbard's workload if he sits ([FantasyPros](https://www.fantasypros.com/nfl/news/609380/jonathon-brooks-leaves-week-2-win-early-with-groin-injury.php))

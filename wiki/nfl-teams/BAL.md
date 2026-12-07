@@ -1,9 +1,10 @@
 ---
 team_code: BAL
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-11-25 [injury] RB Derrick Henry went in and out of concussion protocol during Week 12 prep (hit late in the Week 11 loss at Carolina) but was cleared to play; carried 20 times for 83 yards plus 1 catch in a 26-23 OT loss at Houston — workload intact. See his page. ([SI Betting](https://www.si.com/betting/derrick-henry-injury-update-betting-impact-for-ravens-vs-texans-in-nfl-week-12-2026))
 - 2026-11-30 [injury] Rashod Bateman carries a new ankle injury on the official Week 13 report (LP/LP/FP through Wednesday, Game Status pending) ahead of Sunday's game vs. Cincinnati. See his page. ([Baltimore Ravens official](https://www.baltimoreravens.com/team/injury-report/week/reg-13))
 - 2026-09-27 [injury] TE Mark Andrews exited the Week 3 game vs. Dallas (played in Rio de Janeiro) with a hand injury, returned after halftime; WR Zay Flowers played through a hamstring issue on a reported snap/pitch-count plan. Rashod Bateman picked up added target share. See individual player pages. ([Yahoo Sports](https://sports.yahoo.com/articles/ravens-te-mark-andrews-listed-213916737.html), [CBS Sports](https://www.cbssports.com/nfl/news/zay-flowers-cowboys-week-3-ravens-wr-status/))
 - 2026-09-18/19 [injury] Zay Flowers doubtful for Wk2 vs Saints with an aggravated hamstring — likely boosts Mark Andrews' target share ([Baltimore Beatdown](https://www.baltimoreravens.com/news/jakobi-lane-injured-reserve-wrist-surgery-ravens-rookie-wide-receiver-2026))

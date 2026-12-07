@@ -3,7 +3,7 @@ sleeper_id: '5995'
 name: Justice Hill
 position: RB
 nfl_team: BAL
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News

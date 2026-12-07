@@ -1,9 +1,10 @@
 ---
 team_code: WAS
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-12 [depth-chart] Jayden Daniels has been healthy and starting since Week 5 (no further injury designation through at least Week 11) — the Sept elbow scare and Mariota-starter period is well resolved. Stefon Diggs is the clear, stable WR1 since McLaurin's season-ending injury (23/283/2 over his last 5 games). See both players' pages for the date-scoping caution on a recurring 2025 Daniels-elbow story.
 - 2026-10-19 [injury] WR Terry McLaurin out for season (torn patellar tendon); Mariota (knee) returning to practice this week ([CBS Sports](https://www.cbssports.com/nfl/news/commanders-terry-mclaurin-knee-injury-monday-night-football/), [NFL.com](https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-oct-26))
 - 2026-09-28 [transaction] RB Austin Ekeler expected to sign with Washington; TE Chig Okonkwo (hamstring) and LB Frankie Luvu (groin) uncertain for Week 4 in London, QB Jayden Daniels (elbow) practicing ([NFL.com roundup](https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-sept-28))
 - 2026-09-21 [injury] Jayden Daniels won't need surgery on the dislocated elbow and won't go to IR for now, but is out at least through the Week 4 game vs. Atlanta with Marcus Mariota starting; Stefon Diggs has emerged as the clear early-season #1 target (23.8% target share, WR11 in PPG) in the meantime. See Diggs' page. ([PrizePicks](https://www.prizepicks.com/playbook-article/jayden-daniels-injury-update-how-much-time-will-commanders-qb-miss))

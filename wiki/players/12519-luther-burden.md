@@ -3,7 +3,7 @@ sleeper_id: '12519'
 name: Luther Burden
 position: WR
 nfl_team: CHI
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News

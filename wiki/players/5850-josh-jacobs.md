@@ -3,10 +3,11 @@ sleeper_id: '5850'
 name: Josh Jacobs
 position: RB
 nfl_team: GB
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
+- 2026-12-04 [injury] Still working back from the fractured/surgically-repaired right ring finger — team report says he's "pushing to play" and adjusting to protect the finger in the run game; GB's backfield workload continues to be split with MarShawn Lloyd/Kaleb Johnson while he ramps back up ([Packers.com](https://www.packers.com/news/josh-jacobs-pushing-to-play-bring-juice-to-packers-run-game-dec-4-2026)).
 - 2026-12-01 [injury] Downgraded from Out to Questionable (finger) for the Week 13 game — ~3 weeks after the surgery, consistent with the "maximum of 3 weeks" timeline reported at the time. Trending toward a return after missing multiple games ([CBS Sports injury report](https://www.cbssports.com/nfl/injuries/)).
 - 2026-11-15 [injury] Out for the Week 10 game vs. Minnesota (finger) — the uncertain Week 10 status flagged last sweep resolved to "Out," not a surprise given the surgery. MarShawn Lloyd/Kaleb Johnson continue to carry the Green Bay backfield ([NFL.com injury report](https://www.nfl.com/)).
 - 2026-11-08/09 [injury] Broke his right ring finger trying to stiff-arm a defender in the 1st quarter of the Week 9, 45-27 win over New England (Nov 8) — popped the bone back into place himself on the field. Needs surgery; CBS's Matt Zenitz reports a "maximum of 3 weeks" absence, and coach Matt LaFleur wouldn't rule out an IR stint. Week 10 availability vs. Minnesota is uncertain — matches the current "Out" tag, a major hit to Green Bay's backfield ([TSN](https://www.tsn.ca/nfl/article/lafleur-packers-rb-jacobs-needs-surgery-on-finger-ir-not-ruled-out-n1-50435349/), [Bleacher Report](https://bleacherreport.com/articles/25530880-josh-jacobs-injured-latest-rumors-surgery-decision-and-packers-rbs-timeline-return))

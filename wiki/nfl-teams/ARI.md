@@ -1,6 +1,6 @@
 ---
 team_code: ARI
-last_researched: '2026-12-02'
+last_researched: '2026-12-07'
 ---
 
 ## News
