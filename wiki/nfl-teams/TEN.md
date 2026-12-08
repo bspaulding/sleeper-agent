@@ -1,6 +1,6 @@
 ---
 team_code: TEN
-last_researched: '2026-12-07'
+last_researched: '2026-12-08'
 ---
 
 ## News
