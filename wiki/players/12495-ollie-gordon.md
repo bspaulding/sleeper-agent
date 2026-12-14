@@ -3,10 +3,11 @@ sleeper_id: '12495'
 name: Ollie Gordon
 position: RB
 nfl_team: MIA
-last_researched: '2026-12-07'
+last_researched: '2026-12-14'
 ---
 
 ## News
+- 2026-12-12 [injury] New left ankle sprain — did not practice Wednesday, "appears doubtful" for Sunday's Week 14 game vs. Chicago; live Sleeper sync on gameday (Dec 14) shows him Out. Jaylen Wright projected to lead the backfield committee in his absence. ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/652585/ollie-gordon-ii-appears-doubtful-for-sunday/), [Complex](https://www.complex.com/bets/a/matt-burke/ollie-gordon-fantasy-football-injury-update))
 - 2026-12 [depth-chart] Fully entrenched as Miami's lead back — 16 carries/65 yards in the Week 12 loss to the Jets, projected to stay in the RB2 fantasy range into Week 13 vs. Denver; no competition from Jaylen Wright materialized this deep into Achane's season-ending absence ([RotoBaller](https://www.rotoballer.com/?p=2007802)).
 - 2026-09-28 [injury] Achane's knee diagnosed as a torn ACL (season over, to IR); Gordon played 84% of Wk3 snaps (17 car/41 yds + TD, 3 rec) with Jaylen Wright (neck/foot) inactive. HC Hafley: RBs "going to have their roles" — Wright may reclaim early-down work when healthy. ([RotoStreetJournal](https://www.rotostreetjournal.com/2026/09/28/ollie-gordon-or-jaylen-wright-which-dolphins-rb-to-target-on-the-fantasy-week-4-waiver-wire/))
 - 2026-09-28 [depth-chart] Stepped in for De'Von Achane (knee, exited Wk3 vs. KC in the 1st

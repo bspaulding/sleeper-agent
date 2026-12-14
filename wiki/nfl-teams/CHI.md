@@ -1,9 +1,10 @@
 ---
 team_code: CHI
-last_researched: '2026-12-08'
+last_researched: '2026-12-14'
 ---
 
 ## News
+- 2026-12-12 [injury] RB D'Andre Swift officially Questionable for Week 14 vs. San Francisco; live Sleeper sync on gameday (Dec 14) shows him Out. See his page. ([SI](https://www.si.com/nfl/bears/chicago-bears-friday-week-14-injury-report))
 - 2026-10-13 [injury] Wk5 at GB: Monangai (toe) OUT week-to-week; Caleb Williams (hamstring) questionable, Tyson Bagent named starter; Swift full participant Fri ([Bears.com](https://www.chicagobears.com/news/injury-update-bears-rb-kyle-monangai-ruled-out-qb-caleb-williams-questionable-for-packers-game))
 - 2026-09-23 [injury] QB Caleb Williams' Week 2 hamstring injury will cost him Week 3 vs. Philadelphia — a headwind for D'Andre Swift's passing-game volume even as Swift remains the clear lead back (61.4% snap rate, RB5 in PPG). See Swift's page. ([FantasyPros](https://www.fantasypros.com/nfl/notes/443073/dandre-swift-2026-week-3-outlook.php))
 - 2026-09-20 [injury] Caleb Williams was carted off in the Wk2 9-3 loss to Minnesota with a non-contact right hamstring injury; severity/timetable unknown pending Monday tests, uncertain for the Wk3 MNF vs Philadelphia ([ESPN](https://www.espn.com/nfl/story/_/id/49991729/bears-caleb-williams-leaves-cart-falling-scramble))

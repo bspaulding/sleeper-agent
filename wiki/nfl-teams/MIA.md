@@ -1,9 +1,10 @@
 ---
 team_code: MIA
-last_researched: '2026-12-08'
+last_researched: '2026-12-14'
 ---
 
 ## News
+- 2026-12-12 [injury] RB Ollie Gordon II (new left ankle sprain) appears doubtful for Week 14 vs. Chicago; live Sleeper sync on gameday (Dec 14) shows him Out. Jaylen Wright projected to lead the backfield in his absence. See his page. ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/652585/ollie-gordon-ii-appears-doubtful-for-sunday/))
 - 2026-12 [depth-chart] Ollie Gordon fully entrenched as the lead back behind Achane's season-ending injury, no committee pressure from Wright materializing. Caleb Douglas back from his ankle injury since Week 6 and still a top-3 target on the team. See both players' pages.
 - 2026-09-28 [injury] Starting RB De'Von Achane exited the Wk3 loss vs. KC in the 1st quarter
   with a knee injury, HC Jeff Hafley calling the outlook "not very optimistic" postgame; MRI

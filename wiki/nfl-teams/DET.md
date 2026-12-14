@@ -1,9 +1,10 @@
 ---
 team_code: DET
-last_researched: '2026-12-08'
+last_researched: '2026-12-14'
 ---
 
 ## News
+- 2026-12-07 [injury] RB Jahmyr Gibbs carted off late in the Week 13 win over Atlanta with a low ankle sprain (no bone/severe ligament damage per MRI); "a chance" he's held out Week 14 vs. Tennessee as a precaution. See his page. ([TSN](https://tsn.ca/nfl/article/lions-star-rb-gibbs-carted-to-locker-room/))
 - 2026-11-30 [depth-chart] Jahmyr Gibbs remains the offensive focal point (205 yds/3 TD in the Week 12 loss to Chicago). Amon-Ra St. Brown long since off IR and active despite a recurring ankle issue. See both players' pages — and note the IR entry below is historical (resolved weeks ago).
 - 2026-09-28 [injury] WR1 Amon-Ra St. Brown confirmed still on IR (wrist fracture, 8-10 week window, realistic return Week 5-7) as of this sweep — Jameson Williams, Jahmyr Gibbs and Sam LaPorta continue to absorb the added target share. ([Yahoo Sports](https://sports.yahoo.com/articles/amon-ra-st-brown-injury-152305807.html))
 - 2026-09-14 [depth-chart] Lions beat New Orleans in Week 1 (Sept 13) with Jahmyr Gibbs producing a career-high 29 carries for 156 yards and 2 TDs plus 5 catches — no sign the "minor back issue" cost him volume. Amon-Ra St. Brown remains out (wrist, IR-eligible) per the Sept 9 entry below ([search corroboration via Lions Week 1 recap]).

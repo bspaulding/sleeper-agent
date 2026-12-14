@@ -1,6 +1,6 @@
 ---
 team_code: NE
-last_researched: '2026-12-08'
+last_researched: '2026-12-14'
 ---
 
 ## News

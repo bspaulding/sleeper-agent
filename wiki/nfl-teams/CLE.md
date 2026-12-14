@@ -1,9 +1,10 @@
 ---
 team_code: CLE
-last_researched: '2026-12-08'
+last_researched: '2026-12-14'
 ---
 
 ## News
+- 2026-12-13 [injury] RB Quinshon Judkins ruled OUT for Week 14 vs. Atlanta with a concussion (in protocol all week); Dylan Sampson and Raheim "Rocket" Sanders carry the backfield load. See his page. ([Cleveland Browns](https://www.clevelandbrowns.com/news/quinshon-judkins-out-for-week-14-against-the-falcons-injury-report))
 - 2026-11-11 [injury] Full-sweep re-check: the long-flagged "Judkins ankle/fibula" search ambiguity from the Aug 27 bigboard review is resolved — that story is confirmed dated to the Week 16 2025 injury that ended his rookie season, not a new 2026 event. Judkins' live Sleeper status is clear (Active, no designation) as of this sync. See his page.
 - 2026-09-15 [transaction/injury] Dylan Sampson placed on IR (left knee, injured Wk1 vs Jacksonville), out a minimum of 4 games (eligible back ~Wk7, Oct 18 vs Baltimore); Browns signed Jaleel McLaughlin to fill the RB2/return role — clears the path for Quinshon Judkins as lead back ([Washington Times](https://www.washingtontimes.com/news/2026/sep/15/cleveland-browns-place-running-back-dylan-sampson-injured-reserve/))
 - 2026-09-15 [transaction] RB Dylan Sampson officially placed on IR for the Week 1 knee injury, eligible back as early as Week 6 vs. Baltimore; cements Quinshon Judkins as the clear lead back through at least Week 5. See both players' pages.
