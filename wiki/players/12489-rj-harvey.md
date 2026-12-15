@@ -3,7 +3,7 @@ sleeper_id: '12489'
 name: RJ Harvey
 position: RB
 nfl_team: DEN
-last_researched: '2026-11-07'
+last_researched: '2026-12-15'
 ---
 
 ## News

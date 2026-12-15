@@ -1,6 +1,6 @@
 ---
 team_code: MIN
-last_researched: '2026-12-14'
+last_researched: '2026-12-15'
 ---
 
 ## News

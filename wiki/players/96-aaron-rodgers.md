@@ -3,7 +3,7 @@ sleeper_id: '96'
 name: Aaron Rodgers
 position: QB
 nfl_team: PIT
-last_researched: '2026-12-07'
+last_researched: '2026-12-15'
 ---
 
 ## News

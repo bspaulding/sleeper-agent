@@ -3,7 +3,7 @@ sleeper_id: '2449'
 name: Stefon Diggs
 position: WR
 nfl_team: WAS
-last_researched: '2026-12-07'
+last_researched: '2026-12-15'
 ---
 
 ## News
