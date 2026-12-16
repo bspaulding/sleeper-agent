@@ -1,6 +1,6 @@
 ---
 team_code: MIA
-last_researched: '2026-12-15'
+last_researched: '2026-12-16'
 ---
 
 ## News

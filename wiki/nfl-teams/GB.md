@@ -1,9 +1,10 @@
 ---
 team_code: GB
-last_researched: '2026-12-15'
+last_researched: '2026-12-16'
 ---
 
 ## News
+- 2026-12-13 [injury] TE Tucker Kraft carted off in the first quarter of the Week 14 Sunday-night loss to Buffalo (40-37) with a torn left MCL, likely season-ending per ESPN's Demovsky — his second significant knee injury in about a year after last season's torn ACL. See his page.
 - 2026-12-04 [injury] RB Josh Jacobs (finger) is "pushing to play," still ramping back up and splitting work with MarShawn Lloyd/Kaleb Johnson as he protects the surgically-repaired finger. See his page. ([Packers.com](https://www.packers.com/news/josh-jacobs-pushing-to-play-bring-juice-to-packers-run-game-dec-4-2026))
 - 2026-11-08/09 [injury] RB Josh Jacobs broke his right ring finger in the Week 9, 45-27 win over New England (Nov 8); needs surgery, reported "maximum of 3 weeks" absence per CBS's Matt Zenitz, and coach LaFleur wouldn't rule out IR. Week 10 availability vs. Minnesota is uncertain — a major hit to Green Bay's backfield. See his page. ([TSN](https://www.tsn.ca/nfl/article/lafleur-packers-rb-jacobs-needs-surgery-on-finger-ir-not-ruled-out-n1-50435349/))
 - 2026-09-20/21 [injury] WR Jayden Reed carted off face-first with a neck injury vs. NYJ, hospitalized overnight for observation with movement in extremities (positive sign) but no return timeline; ruled out for Wk3 vs. Atlanta — see his page ([Spectrum News 1](https://spectrumnews1.com/wi/milwaukee/news/2026/09/21/packers-jayden-reed-neck-injury))

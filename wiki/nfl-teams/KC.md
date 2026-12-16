@@ -1,9 +1,10 @@
 ---
 team_code: KC
-last_researched: '2026-12-15'
+last_researched: '2026-12-16'
 ---
 
 ## News
+- 2026-12-16 [injury] Mahomes' Questionable tag resolved: new Week 14 (Dec 13) hamstring tweak on a negated 12-yard run, not a recurrence of the Nov elbow strain — he didn't miss a snap and expects to play Week 15 MNF at New England (Dec 21). See his page.
 - 2026-12-04 [depth-chart] Kenneth Walker III back from a 3-game groin absence, started the Week 13 win over the Rams (17-10); Emmett Johnson reverts to backup. See both players' pages.
 - 2026-11-10 [transaction] Acquired WR Josh Downs from IND just ahead of the trade deadline (gave up 2027 4th/5th-round picks) to address a league-low WR receiving-yards/game mark; part of a broader Colts sell-off (also moved Quenton Nelson, DeForest Buckner, Keenan Allen). See his page. ([NFL.com](https://www.nfl.com/news/josh-downs-chiefs-colts-trade))
 - 2026-11-08 [injury] Beat the Jets 35-12 in Week 9 (Nov 8) but banged up two offensive weapons: Patrick Mahomes hurt his throwing elbow on a strip-sack (MRI clean, day-to-day, expected to play Week 10 vs. Atlanta) and Xavier Worthy suffered a hamstring injury that puts him at greater risk of missing that game. See both players' pages. ([AJC](https://www.ajc.com/news/2026/11/reid-patrick-mahomes-day-to-day-after-hurting-throwing-elbow-in-lopsided-win-over-the-jets/), [EssentiallySports](https://www.essentiallysports.com/nfl-active-news-chiefs-chiefs-injury-report-andy-reid-shares-grim-wr-update-after-patrick-mahomes-suffers-double-loss-rashee-rice-xavier-worthy))
