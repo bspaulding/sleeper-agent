@@ -1,9 +1,10 @@
 ---
 team_code: NE
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12-15 [transaction/injury] A.J. Brown's regular season is over — the team used its final (8th) return-from-IR designation on RB TreVeyon Henderson instead of Brown, who is no longer eligible to return before the postseason. See his page. ([NBC Sports Boston](https://www.nbcsportsboston.com/nfl/new-england-patriots/aj-brown-regular-season-over-treveyon-henderson-activated-injured-reserve/820069/))
 - 2026-11-23 [injury/depth-chart] Backfield thinned further: Rhamondre Stevenson (knee) reportedly facing a multi-week absence per Rapoport (conflicts with other Patriots reporting that only had him Questionable — see his page) and TreVeyon Henderson is out with an illness. Corey Kiner (previously unrostered-in-wiki) and Lan Larison are now the top two healthy RBs on the depth chart per ESPN's Mike Reiss. See Stevenson's and Kiner's pages. ([Bleacher Report](https://bleacherreport.com/articles/25531418-rhamondre-stevenson-injured-latest-rumors-patriots-rb-and-fantasy-outlook-depth-chart))
 - 2026-11-06/09 [injury] Both backfield/receiving pieces banged up in the Week 9 game vs. Green Bay (Nov 8): A.J. Brown ruled OUT beforehand with a new knee injury (separate from his earlier ankle sprain; has played only 3 games all season) and TreVeyon Henderson also ruled out; Rhamondre Stevenson left the game itself with a knee injury of his own and has no confirmed diagnosis yet, status unsettled for Week 10 at Detroit (Nov 15). See all three players' pages. ([Boston.com](https://www.boston.com/sports/new-england-patriots/2026/11/06/patriots-packers-injury-report-aj-brown/))
 - 2026-09-27 [depth-chart] RB touches split roughly evenly between TreVeyon Henderson and Rhamondre Stevenson in a 35-6 Week 3 blowout loss to Jacksonville (8 car/23 yds + 1 catch for Henderson vs. Stevenson) — a step down from Henderson's clear Week 2 lead role (60% snaps); appears game-script driven rather than a role change. See Henderson's page. ([CBS Sports](https://www.cbssports.com/fantasy/football/news/patriots-treveyon-henderson-stymied-in-week-3-loss/))

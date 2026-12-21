@@ -1,9 +1,10 @@
 ---
 team_code: DET
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12-18 [injury] Update: Gibbs carries no injury designation on the Friday report ahead of Week 15 vs. Minnesota — said he's at "90 to 95 percent" after the Dec 13 ankle sprain below. Amon-Ra St. Brown's live Sleeper status currently shows Out, but search results for his specific cause this sweep kept surfacing a Dec 2025 Christmas-game story (confirmed stale, see his page) — no reliable 2026-dated cause found; recheck next sweep. ([TSN](https://www.tsn.ca/nfl/article/lions-star-rb-gibbs-carted-to-locker-room/))
 - 2026-12-07 [injury] RB Jahmyr Gibbs carted off late in the Week 13 win over Atlanta with a low ankle sprain (no bone/severe ligament damage per MRI); "a chance" he's held out Week 14 vs. Tennessee as a precaution. See his page. ([TSN](https://tsn.ca/nfl/article/lions-star-rb-gibbs-carted-to-locker-room/))
 - 2026-11-30 [depth-chart] Jahmyr Gibbs remains the offensive focal point (205 yds/3 TD in the Week 12 loss to Chicago). Amon-Ra St. Brown long since off IR and active despite a recurring ankle issue. See both players' pages — and note the IR entry below is historical (resolved weeks ago).
 - 2026-09-28 [injury] WR1 Amon-Ra St. Brown confirmed still on IR (wrist fracture, 8-10 week window, realistic return Week 5-7) as of this sweep — Jameson Williams, Jahmyr Gibbs and Sam LaPorta continue to absorb the added target share. ([Yahoo Sports](https://sports.yahoo.com/articles/amon-ra-st-brown-injury-152305807.html))

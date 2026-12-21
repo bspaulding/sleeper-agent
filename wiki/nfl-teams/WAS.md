@@ -1,9 +1,10 @@
 ---
 team_code: WAS
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12-06 [injury] Update: Daniels left ankle injury vs. Titans (Dec 6 loss) — stepped on by his own lineman, ruled out at halftime; X-rays negative, MRI clean, trending back to practice per HC Dan Quinn. Matches the current Questionable tag; a Week 15 Falcons report shows only a "left elbow" full-practice note with no ankle designation, suggesting he's close to clear. See his page. Jacory Croskey-Merritt (RB1) also carries a live Questionable tag with no confirmed cause found this sweep. ([NFL.com](https://www.nfl.com/news/commanders-qb-jayden-daniels-ankle-injury-titans))
 - 2026-12 [depth-chart] Jayden Daniels has been healthy and starting since Week 5 (no further injury designation through at least Week 11) — the Sept elbow scare and Mariota-starter period is well resolved. Stefon Diggs is the clear, stable WR1 since McLaurin's season-ending injury (23/283/2 over his last 5 games). See both players' pages for the date-scoping caution on a recurring 2025 Daniels-elbow story.
 - 2026-10-19 [injury] WR Terry McLaurin out for season (torn patellar tendon); Mariota (knee) returning to practice this week ([CBS Sports](https://www.cbssports.com/nfl/news/commanders-terry-mclaurin-knee-injury-monday-night-football/), [NFL.com](https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-oct-26))
 - 2026-09-28 [transaction] RB Austin Ekeler expected to sign with Washington; TE Chig Okonkwo (hamstring) and LB Frankie Luvu (groin) uncertain for Week 4 in London, QB Jayden Daniels (elbow) practicing ([NFL.com roundup](https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-sept-28))

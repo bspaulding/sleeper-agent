@@ -3,10 +3,11 @@ sleeper_id: '7547'
 name: Amon-Ra St. Brown
 position: WR
 nfl_team: DET
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12 [injury] Full-sweep flag: live Sleeper status currently shows Out, but search results keep surfacing a Dec 25, 2025 Christmas-Day-vs-Vikings story (knee injury, DNP Monday, Active/questionable, eventual late-game leg injury) — confirmed as last season, not this one (2026's Christmas game hasn't been played as of this Dec 21 sweep). No reliable 2026-dated cause found for the current Out tag; recheck with a Week 15/16-specific query next sweep rather than trusting this designation's cause.
 - 2026-11 [injury] Managing a recurring ankle issue through late Oct/early Nov (DNP 10/28, limited again 11/5) but has not missed a game over it — active and remains Detroit's clear WR1 target hog. Re-confirming this to future sweeps: searches on this player keep surfacing a 2025 Thanksgiving-vs-Packers low-ankle-sprain story that is NOT current; verify article dates carefully. ([NBC Sports](https://www.nbcsports.com/fantasy/football/player-news/2026-10-28/st-brown-ankle-held-out-of-wednesdays-practice), [RotoBaller](https://www.rotoballer.com/player-news/amon-ra-st-brown-limited-again-in-thursdays-practice-ttwentyman/1985046))
 - 2026-11-15 [injury] Questionable for the Week 10 game vs. New England (rib) — a new, minor issue; notably he's active and playing at all, which closes the loop on the Sept 28 IR note below (he's been well off IR for some time but this page hadn't logged the return) ([NFL.com injury report](https://www.nfl.com/)).
 - 2026-09-28 [injury] Confirmed still on IR (wrist fracture, 8-10 week recovery window) as of this sweep — realistic return target remains Week 5-7. Jameson Williams, Jahmyr Gibbs and Sam LaPorta continue to absorb the added target share in his absence. ([Yahoo Sports](https://sports.yahoo.com/articles/amon-ra-st-brown-injury-152305807.html))

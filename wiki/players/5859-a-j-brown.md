@@ -3,10 +3,11 @@ sleeper_id: '5859'
 name: A.J. Brown
 position: WR
 nfl_team: NE
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12-15 [transaction/injury] Done for the regular season — New England used its 8th and final regular-season return-from-IR designation on RB TreVeyon Henderson instead of Brown, and teams only get 8 (plus 2 more only if they make the playoffs). Brown is no longer eligible to return from IR before the postseason; a return now depends entirely on New England making the playoffs. Supersedes the "est. return Week 16" framing below. ([NBC Sports Boston](https://www.nbcsportsboston.com/nfl/new-england-patriots/aj-brown-regular-season-over-treveyon-henderson-activated-injured-reserve/820069/), [Field Level Media](https://fieldlevelmedia.com/news/a-j-brown-now-out-until-playoffs-after-patriots-tap-treveyon-henderson-to-return/))
 - 2026-12-01 [injury] Now on IR with a hamstring injury (est. return Week 16) per the current team injury report — a third, separate injury from the ankle (Sept, IR) and knee (Nov, Questionable) issues tracked below. Pulled in the 3rd quarter of a Nov. 16-ish loss to Detroit per earlier reporting; has now played in just 4 of a possible 10 games this season ([CBS Sports injury report](https://www.cbssports.com/nfl/injuries/), [Boston.com](https://www.boston.com/sports/new-england-patriots/2026/11/18/new-england-patriots-injury-update-a-j-brown-hamstring-nfl-football/)).
 - 2026-11-15 [injury] Questionable for the Week 10 game at Detroit (ankle/knee) — played through it rather than sitting; continues the pattern of only 3 games played all season between the ankle IR stint and this knee issue ([NFL.com injury report](https://www.nfl.com/)).
 - 2026-11-06 [injury] Ruled OUT for the Week 9 game (Nov 8 vs. Green Bay) with a knee injury — a new issue, separate from the earlier ankle sprain; TreVeyon Henderson was also ruled out for that game. Brown has played in just 3 games all season between the two injuries — matches the current "Questionable" tag heading into Week 10 ([Boston.com](https://www.boston.com/sports/new-england-patriots/2026/11/06/patriots-packers-injury-report-aj-brown/))

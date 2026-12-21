@@ -1,9 +1,10 @@
 ---
 team_code: PHI
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12 [depth-chart] Catch-up entry: Joe Milton (signed off Dallas' practice squad in October after Hurts' IR placement) has been the starting QB since Week 9, beating out Tanner McKee for the job. Saquon Barkley continued to play through a stinger designation (100 yds/2 TD vs. Arizona Week 13) with no game-status tag in Weeks 13-14. See both players' pages. ([SI](https://www.si.com/nfl/meet-joe-milton-the-eagles-new-starting-quarterback))
 - 2026-12-04 [injury] Week 13 injury report (vs. Cardinals): DeVonta Smith listed Questionable after a big game at Dallas on Thanksgiving left him beaten up; Saquon Barkley a full practice participant Friday with no game designation. See their pages. ([Philadelphia Inquirer](https://www.inquirer.com/eagles/week-13-injury-report-devonta-smith-saquon-barkley-20261204.html))
 - 2026-11-16 [injury] DeVonta Smith's hamstring has lingered since Week 6 with no clear return date; still showing Out live as of this sweep (Week 11). See his page.
 - 2026-10-26 [injury] Lost 38-21 to DAL on MNF (5th straight loss), short-handed: Hurts (clots, likely season-long), DeVonta Smith, Dontayvion Wicks out; Barkley left with back injury; Covey (knee) out — see player pages ([NFL.com](https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-oct-26), [ESPN recap](https://www.espn.com/nfl/recap?gameId=401873009))

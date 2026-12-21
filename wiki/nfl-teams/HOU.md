@@ -1,9 +1,10 @@
 ---
 team_code: HOU
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12-09 [injury] RB David Montgomery's season ends on IR with a new, separate foot injury (sprained foot, walking boot ~6 weeks) suffered in the loss to Pittsburgh — distinct from the groin issue that had already resolved into the Montgomery/Marks timeshare noted just below. Woody Marks is now the clear, sole lead back. See his page. ([Yourvalley/AP](https://www.yourvalley.net/stories/texans-place-david-montgomery-on-injured-reserve-with-a-season-ending-foot-injury,748174))
 - 2026-12-03 [depth-chart] Nico Collins fully healthy and dominant (191 yds/TD Wk13 vs DEN, 104 yds/TD Wk12 vs JAX) — the Wk10 doubtful tag below resolved cleanly. Backfield is now a Montgomery/Marks timeshare (both back from injury — groin and concussion respectively) rather than either holding a clear lead role. See all three players' pages.
 - 2026-11-11 [injury] Heading into the Week 10 SNF game vs. Detroit (Nov 15): WR Nico Collins (designated to return from IR) is a non-participant at midweek practice and trending doubtful, with the coach unwilling to commit to him playing; RB David Montgomery's groin injury (since Oct 11) has kept him out for weeks, with a return more likely around Week 11 (Nov 15 at Cleveland per that report's numbering) than this week. Woody Marks remains the clear lead back in Montgomery's absence. See both players' pages. ([4for4](https://www.4for4.com/news/texans-wr-nico-collins-doubtful-week-10))
 - 2026-10-13 [injury] Wk5 win vs TEN: Montgomery left with groin injury (week-to-week), Woody Marks took over lead role; Nico Collins 5 catches ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/642038/nico-collins-five-grabs-in-week-5-win/))

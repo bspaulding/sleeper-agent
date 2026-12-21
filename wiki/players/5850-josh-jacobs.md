@@ -3,10 +3,11 @@ sleeper_id: '5850'
 name: Josh Jacobs
 position: RB
 nfl_team: GB
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12-13 [injury] Played through the finger/ankle issues in the Week 14 loss to Buffalo (40-37) — 19 carries for 76 yards and a TD, continuing to carry the early-down workload. Workload/role intact despite the lingering injury management. ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/653231/tucker-kraft-likely-needs-season-ending-mcl-surgery/))
 - 2026-12-04 [injury] Still working back from the fractured/surgically-repaired right ring finger — team report says he's "pushing to play" and adjusting to protect the finger in the run game; GB's backfield workload continues to be split with MarShawn Lloyd/Kaleb Johnson while he ramps back up ([Packers.com](https://www.packers.com/news/josh-jacobs-pushing-to-play-bring-juice-to-packers-run-game-dec-4-2026)).
 - 2026-12-01 [injury] Downgraded from Out to Questionable (finger) for the Week 13 game — ~3 weeks after the surgery, consistent with the "maximum of 3 weeks" timeline reported at the time. Trending toward a return after missing multiple games ([CBS Sports injury report](https://www.cbssports.com/nfl/injuries/)).
 - 2026-11-15 [injury] Out for the Week 10 game vs. Minnesota (finger) — the uncertain Week 10 status flagged last sweep resolved to "Out," not a surprise given the surgery. MarShawn Lloyd/Kaleb Johnson continue to carry the Green Bay backfield ([NFL.com injury report](https://www.nfl.com/)).

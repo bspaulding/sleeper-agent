@@ -1,9 +1,10 @@
 ---
 team_code: GB
-last_researched: '2026-12-16'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12-13 [injury] RB Josh Jacobs played through his finger/ankle issue in the Week 14 loss to Buffalo (same game as the Kraft injury below) — 19 carries for 76 yards and a TD, workload intact. See his page.
 - 2026-12-13 [injury] TE Tucker Kraft carted off in the first quarter of the Week 14 Sunday-night loss to Buffalo (40-37) with a torn left MCL, likely season-ending per ESPN's Demovsky — his second significant knee injury in about a year after last season's torn ACL. See his page.
 - 2026-12-04 [injury] RB Josh Jacobs (finger) is "pushing to play," still ramping back up and splitting work with MarShawn Lloyd/Kaleb Johnson as he protects the surgically-repaired finger. See his page. ([Packers.com](https://www.packers.com/news/josh-jacobs-pushing-to-play-bring-juice-to-packers-run-game-dec-4-2026))
 - 2026-11-08/09 [injury] RB Josh Jacobs broke his right ring finger in the Week 9, 45-27 win over New England (Nov 8); needs surgery, reported "maximum of 3 weeks" absence per CBS's Matt Zenitz, and coach LaFleur wouldn't rule out IR. Week 10 availability vs. Minnesota is uncertain — a major hit to Green Bay's backfield. See his page. ([TSN](https://www.tsn.ca/nfl/article/lafleur-packers-rb-jacobs-needs-surgery-on-finger-ir-not-ruled-out-n1-50435349/))

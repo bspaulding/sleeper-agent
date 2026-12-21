@@ -3,10 +3,11 @@ sleeper_id: '9753'
 name: Zach Charbonnet
 position: RB
 nfl_team: SEA
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-11-29ish [injury] Suffered a shoulder injury during the Week 12 game at San Francisco, left the game; X-rays reportedly came back negative. Live Sleeper status still shows Out as of this sweep — no confirmed return date found; this likely explains the current Out tag (gap in page coverage between this and the Sept 21 entry below). Recheck current practice participation before assuming a return. ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/650520/zach-charbonnet-injures-shoulder-in-week-12/))
 - 2026-09-21 [injury] Now eligible to return to practice (PUP 4-game min. now satisfied window opening) — HC Mike Macdonald wants to maximize his practice reps before deciding when he's actually ready to play ([Athlon](https://athlonsports.com/nfl/seattle-seahawks/mike-macdonald-offers-encouraging-update-zach-charbonnet))
 
 - 2026-08-31 [injury] Officially moved to Reserve/PUP at the 53-man cutdown, which locks in a minimum 4-game absence (out through at least Weeks 1-4); earliest eligible return is Seattle's Week 5 game at San Francisco on Oct. 11, though ESPN's Jeremy Fowler frames mid-October as the more realistic target rather than the calendar minimum ([Heavy.com](https://heavy.com/sports/nfl/seattle-seahawks/zach-charbonnet-injury-update-reserve-pup/)).

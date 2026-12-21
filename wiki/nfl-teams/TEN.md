@@ -1,9 +1,10 @@
 ---
 team_code: TEN
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-11-21 [injury] Catch-up entry: RB Tyjae Spears placed on IR with a knee injury ahead of the Dallas game (min. 4-game absence); live Sleeper status still shows IR this sweep with no confirmed activation found. WR Carnell Tate's live status also still shows Out, over a month past the Nov 18 "hopeful for Week 11" note below with no corroborating news found — flagging both for a closer follow-up next sweep rather than assuming either is close to returning. See both players' pages.
 - 2026-12-04 [injury] WR/returner Chimere Dike is having season-ending shoulder surgery — HC Robert Saleh said the injury was more serious than initial tests indicated; he'll go on IR. Dike's offensive-WR snaps were already marginal behind the starting trio (see his page), so the bigger loss is special-teams value, not an opened target share. ([Fox Sports](https://foxsports.com/stories/nfl/tennessee-titans-chimere-dike-injury-washington-commanders))
 - 2026-09-25 [injury] Both Tony Pollard and Tyjae Spears picked up ankle injuries in the Week 2 loss to Philadelphia; Pollard carries no formal designation and is expected to play Week 3, Spears is questionable. Rookie 5th-rounder Nick Singleton is seeing early change-of-pace work behind both. ([Yahoo Sports](https://sports.yahoo.com/articles/titans-rb-tony-pollard-no-210810837.html))
 - 2026-09-14 [depth-chart] News-sweep update: our Week 1 streaming pickup didn't pan out on paper — Titans lost 23-10 at home to the Jets, with the Jets' revamped front seven shutting down Tennessee's run game and applying steady pressure on QB Cam Ward (19/32, 140 yds, 1 TD). One quiet week doesn't undo the pre-season logic (opponent-weakness matchup streaming, not "this DEF is good") — but the specific read that the Jets QB would turn the ball over often looks stale now that Geno Smith is no longer New York's starter; worth re-verifying opponent QB situations before the next streaming decision rather than reusing last year's scouting reflexively ([ESPN box score](https://www.espn.com/nfl/game/_/gameId/401872924/jets-titans), [Titans.com recap](https://www.tennesseetitans.com/news/titans-drop-season-opener-to-jets-23-10)).
