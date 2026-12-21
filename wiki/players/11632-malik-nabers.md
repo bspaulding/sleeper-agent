@@ -3,7 +3,7 @@ sleeper_id: '11632'
 name: Malik Nabers
 position: WR
 nfl_team: NYG
-last_researched: '2026-12-21'
+last_researched: '2026-12-15'
 ---
 
 ## News

@@ -3,7 +3,7 @@ sleeper_id: '7564'
 name: Ja'Marr Chase
 position: WR
 nfl_team: CIN
-last_researched: '2026-12-21'
+last_researched: '2026-12-15'
 ---
 
 ## News

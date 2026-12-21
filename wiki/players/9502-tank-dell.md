@@ -3,7 +3,7 @@ sleeper_id: '9502'
 name: Tank Dell
 position: WR
 nfl_team: HOU
-last_researched: '2026-12-21'
+last_researched: '2026-12-15'
 ---
 
 ## News
