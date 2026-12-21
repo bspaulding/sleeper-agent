@@ -3,7 +3,7 @@ sleeper_id: '9480'
 name: Brenton Strange
 position: TE
 nfl_team: JAX
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News

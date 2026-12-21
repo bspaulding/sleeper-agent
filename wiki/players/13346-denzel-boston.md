@@ -3,10 +3,11 @@ sleeper_id: '13346'
 name: Denzel Boston
 position: WR
 nfl_team: CLE
-last_researched: '2026-12-15'
+last_researched: '2026-12-21'
 ---
 
 ## News
+- 2026-12-14 [injury] New concussion (distinct from the quad/toe issues below) suffered in the Week 14 win over Atlanta after 2 catches/12 yards before exiting early; in concussion protocol, DNP Wed/Thu, limited (clearing protocol) Friday — Questionable for the Week 15 game vs. the Giants. Same Browns report lists Quinshon Judkins (also concussion protocol, see his page) and Mike Hall Jr. as Out. ([Cleveland Browns](https://www.clevelandbrowns.com/news/denzel-boston-questionable-for-week-15-against-the-giants-injury-report))
 - 2026-12-07 [injury] New quad injury suffered on a punt return in the Week 10 win over Houston (distinct from the toe/heel issues below); at risk of missing a second straight game (vs. Cincinnati) as of this report. Live Sleeper sync on gameday (Dec 14, Week 14 vs. Cincinnati) shows him Out. ([bet365](https://news.bet365.com/en-us/article/denzel-boston-injury-update-and-game-status-against-cincinnati-bengals/2026120222171981791))
 - 2026-11-08 [injury] Toe injury suffered in the Week 9 OT loss to New Orleans; sat out Wed/Thu practice, limited Friday, listed Questionable for the Week 10 Texans game (one report had him leaving the building Friday in a walking boot, raising doubt) but ultimately active and played — deemed minor in the end. Browns had their Week 11 bye immediately after, and no Week 12 update has surfaced yet to explain the still-open "Questionable" tag; worth a specific follow-up before relying on his role this week. ([Cleveland Browns](https://www.clevelandbrowns.com/news/denzel-boston-questionable-for-week-10-vs-the-texans-injury-report), [Fantasy Footballers](https://www.thefantasyfootballers.com/news/647821/denzel-boston-active-for-sundays-game/))
 - 2026-09-22 [depth-chart] Has emerged as Cleveland's clear #1 fantasy WR through 2 games — 7 catches, 154 yards, 2 TDs on 11 targets (team-high 7 targets in Week 2 vs. Tampa Bay, incl. a 55-yard catch-and-run score), ahead of veteran KC Concepcion. ([DK Network](https://dknetwork.draftkings.com/2026/09/22/is-denzel-boston-a-must-add-waiver-wire-pickup-for-week-3/))
