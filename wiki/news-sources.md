@@ -1,5 +1,5 @@
 ---
-last_swept: '2026-12-16T13:19:33+00:00'
+last_swept: '2026-12-21T14:30:00+00:00'
 ---
 
 # News sweep checkpoint
