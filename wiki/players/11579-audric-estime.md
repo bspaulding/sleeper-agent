@@ -3,7 +3,7 @@ sleeper_id: '11579'
 name: Audric Estimé
 position: RB
 nfl_team: NO
-last_researched: '2026-12-15'
+last_researched: '2026-12-22'
 ---
 
 ## News

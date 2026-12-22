@@ -3,7 +3,7 @@ sleeper_id: '12512'
 name: Quinshon Judkins
 position: RB
 nfl_team: CLE
-last_researched: '2026-12-21'
+last_researched: '2026-12-22'
 ---
 
 ## News

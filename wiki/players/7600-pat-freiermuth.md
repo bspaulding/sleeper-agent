@@ -3,7 +3,7 @@ sleeper_id: '7600'
 name: Pat Freiermuth
 position: TE
 nfl_team: PIT
-last_researched: '2026-12-15'
+last_researched: '2026-12-22'
 ---
 
 ## News

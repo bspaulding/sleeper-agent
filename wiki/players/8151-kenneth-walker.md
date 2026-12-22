@@ -3,7 +3,7 @@ sleeper_id: '8151'
 name: Kenneth Walker
 position: RB
 nfl_team: KC
-last_researched: '2026-12-15'
+last_researched: '2026-12-22'
 ---
 
 ## News

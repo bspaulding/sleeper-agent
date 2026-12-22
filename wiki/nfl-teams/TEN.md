@@ -1,9 +1,10 @@
 ---
 team_code: TEN
-last_researched: '2026-12-21'
+last_researched: '2026-12-22'
 ---
 
 ## News
+- 2026-12-20 [injury] Resolves the prior sweep's open flag on Carnell Tate's live Out tag: he suffered a new left ankle injury vs. Indianapolis (1st quarter, 3 catches/21 yds before exiting), downgraded Questionable to Out — not a continuation of his earlier shoulder issue. See his page. ([TSN](https://www.tsn.ca/nfl/article/titans-star-rookie-wr-tate-leaves-game-with-ankle-injury-n1-50839573/))
 - 2026-11-21 [injury] Catch-up entry: RB Tyjae Spears placed on IR with a knee injury ahead of the Dallas game (min. 4-game absence); live Sleeper status still shows IR this sweep with no confirmed activation found. WR Carnell Tate's live status also still shows Out, over a month past the Nov 18 "hopeful for Week 11" note below with no corroborating news found — flagging both for a closer follow-up next sweep rather than assuming either is close to returning. See both players' pages.
 - 2026-12-04 [injury] WR/returner Chimere Dike is having season-ending shoulder surgery — HC Robert Saleh said the injury was more serious than initial tests indicated; he'll go on IR. Dike's offensive-WR snaps were already marginal behind the starting trio (see his page), so the bigger loss is special-teams value, not an opened target share. ([Fox Sports](https://foxsports.com/stories/nfl/tennessee-titans-chimere-dike-injury-washington-commanders))
 - 2026-09-25 [injury] Both Tony Pollard and Tyjae Spears picked up ankle injuries in the Week 2 loss to Philadelphia; Pollard carries no formal designation and is expected to play Week 3, Spears is questionable. Rookie 5th-rounder Nick Singleton is seeing early change-of-pace work behind both. ([Yahoo Sports](https://sports.yahoo.com/articles/titans-rb-tony-pollard-no-210810837.html))

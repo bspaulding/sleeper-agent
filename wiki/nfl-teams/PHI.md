@@ -1,9 +1,10 @@
 ---
 team_code: PHI
-last_researched: '2026-12-21'
+last_researched: '2026-12-22'
 ---
 
 ## News
+- 2026-12-19 [injury] Lost 25-17 to Seattle (eliminated from playoff contention): Saquon Barkley suffered his 3rd stinger of the season (2nd-quarter hit from Uchenna Nwosu, ruled out, finished 11 car/37 yds + 2 rec/19 yds) and QB Joe Milton III was carted off with a left high-ankle sprain (sacked by Byron Murphy II) — Milton "unlikely" for Week 16 vs. Houston (Thu, Dec 24) per NFL Network's Garafolo, with Tanner McKee (2/6, 19 yds, 1 INT in relief) the likely next starter. Resolves the prior sweep's open "recheck Barkley's live Out tag" flag. See Barkley's and Milton's pages. ([TSN](https://www.tsn.ca/nfl/article/eagles-star-barkley-suffers-stinger-in-first-half-ruled-out-vs-seahawks-n1-50832077/), [IBTimes](https://www.ibtimes.com.au/joe-milton-ankle-injury-eagles-seahawks-loss-1881113))
 - 2026-12 [depth-chart] Catch-up entry: Joe Milton (signed off Dallas' practice squad in October after Hurts' IR placement) has been the starting QB since Week 9, beating out Tanner McKee for the job. Saquon Barkley continued to play through a stinger designation (100 yds/2 TD vs. Arizona Week 13) with no game-status tag in Weeks 13-14. See both players' pages. ([SI](https://www.si.com/nfl/meet-joe-milton-the-eagles-new-starting-quarterback))
 - 2026-12-04 [injury] Week 13 injury report (vs. Cardinals): DeVonta Smith listed Questionable after a big game at Dallas on Thanksgiving left him beaten up; Saquon Barkley a full practice participant Friday with no game designation. See their pages. ([Philadelphia Inquirer](https://www.inquirer.com/eagles/week-13-injury-report-devonta-smith-saquon-barkley-20261204.html))
 - 2026-11-16 [injury] DeVonta Smith's hamstring has lingered since Week 6 with no clear return date; still showing Out live as of this sweep (Week 11). See his page.
