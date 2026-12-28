@@ -1,9 +1,10 @@
 ---
 team_code: SEA
-last_researched: '2026-12-22'
+last_researched: '2026-12-28'
 ---
 
 ## News
+- 2026-12-23 [injury] Zach Charbonnet entered the concussion protocol (separate, new issue from the Nov 29 shoulder below) after the Week 15 win over Philadelphia — non-participant in Week 16 walkthrough ahead of the Christmas Day Rams game, coach Macdonald confirmed he remains in protocol. See his page.
 - 2026-11-29ish [injury] Catch-up entry: Zach Charbonnet suffered a shoulder injury during the Week 12 game at San Francisco (left the game; X-rays reportedly negative). Live Sleeper status still shows him Out as of this sweep with no confirmed return date found — likely explains the current tag. See his page. ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/650520/zach-charbonnet-injures-shoulder-in-week-12/))
 - 2026-11-10 [injury] Darnold update: still not ready to return as of this check, remains week-to-week with the quad (not the previously-reported cracked rib); has a chance to play Week 10 at Las Vegas (Nov 15) since the team's bye follows in Week 11. See his page. ([Covers.com](https://www.covers.com/nfl/when-will-sam-darnold-return-2026))
 - 2026-11-04 [injury] QB Sam Darnold (quad) is out for Week 9 vs Arizona and week-to-week; Drew Lock (elbow) expected to start with Jalen Milroe as backup, and Seattle may add a QB — see Darnold's page ([Yahoo Sports](https://sports.yahoo.com/nfl/breaking-news/article/sam-darnold-ruled-out-for-week-9-game-vs-cardinals-due-to-quad-injury-191334773.html))

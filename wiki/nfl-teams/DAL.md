@@ -1,6 +1,6 @@
 ---
 team_code: DAL
-last_researched: '2026-12-22'
+last_researched: '2026-12-28'
 ---
 
 ## News

@@ -1,9 +1,10 @@
 ---
 team_code: MIN
-last_researched: '2026-12-22'
+last_researched: '2026-12-28'
 ---
 
 ## News
+- 2026-12-25 [injury] RB Jordan Mason (ankle), TE T.J. Hockenson, QB J.J. McCarthy and C Ryan Kelly all ruled out of the Christmas Day home game vs. Detroit. See Mason's and Hockenson's pages. ([Star Tribune](https://www.startribune.com/vikings-tj-hockenson-jordan-mason-jj-mccarthy-ryan-kelly-to-miss-christmas-day-game-vs-lions/601552447))
 - 2026-11-05 [injury] QB Kyler Murray ruled out of the Week 9 MNF game vs. Buffalo with a hamstring strain (confirmed by MRI), not under IR consideration; Carson Wentz started in his place. Next game is at Green Bay Nov 15 (Week 10), status still uncertain — see Murray's page. ([AP via alaskasnewssource](https://www.alaskasnewssource.com/2026/11/05/vikings-sit-murray-with-hamstring-strain-will-start-wentz-qb-against-bills-monday-night/))
 - 2026-09-27 [injury] Justin Jefferson (ankle) was ruled OUT of the Week 3 loss to Tampa Bay, status uncertain into Week 4 vs. Miami — Jordan Addison stepped into the WR1 role in his absence (3 rec/75 yds/1 TD). See both players' pages. ([MPR News](https://www.mprnews.org/story/2026/09/27/justin-jefferson-out-to-ankle-injury-as-vikings-beat-buccaneers))
 - 2026-09-21 [injury] Kyler Murray cleared the concussion protocol Monday, set to start Wk3 vs. Tampa Bay — see his page ([NFL.com](https://www.nfl.com/news/kyler-murray-clears-concussion-protocol-will-start-vikings-bears))

@@ -1,9 +1,10 @@
 ---
 team_code: JAX
-last_researched: '2026-12-22'
+last_researched: '2026-12-28'
 ---
 
 ## News
+- 2026-12-24 [injury] Resolves the entry below: Trevor Lawrence cleared the concussion protocol and started Sunday night vs. Dallas. See his page.
 - 2026-12-14/19 [injury] QB Trevor Lawrence entered concussion protocol after the Dec 14 win over Pittsburgh (27-9), wasn't cleared in time, and was ruled OUT for the Week 15 game at Houston (Dec 19 final report) — Quinn Ewers makes his 4th career start in relief. See Lawrence's page. ([SI Jaguars](https://www.si.com/nfl/jaguars/onsi/jacksonville-latest-injury-report-means-trevor-lawrence))
 - 2026-11-29 [injury] Closes the loop on the Dec 1 "questionable" entries on all three players' pages: WR Parker Washington (shoulder), RB Bhayshul Tuten (ankle/foot), and TE Brenton Strange (concussion) were all officially ruled out for the Week 13 game vs. Chicago on the Friday final report — not just questionable. Worth a recheck of practice participation heading into Week 14 before assuming any of the three plays. ([Yardbarker](https://www.yardbarker.com/nfl/articles/jaguars_rule_out_wr_parker_washington_rb_bhayshul_tuten/s1_14819_44628431))
 - 2026-09-20 [depth-chart] Bhayshul Tuten confirmed as the clear lead back over Chris Rodriguez: Wk2 13 car/65 yds/TD + 2 rec vs Rodriguez's 6 car/13 yds/0 rec, consistent with the Wk1 split (Tuten 49% snaps/16 touches vs Rodriguez 40%/6 touches) ([CBS Sports](https://www.cbssports.com/fantasy/football/news/jaguars-chris-rodriguez-minimal-output-again-in-week-2))
