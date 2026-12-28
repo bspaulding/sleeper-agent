@@ -1,9 +1,10 @@
 ---
 team_code: CLE
-last_researched: '2026-12-22'
+last_researched: '2026-12-28'
 ---
 
 ## News
+- 2026-12-25 [injury] RB Quinshon Judkins cleared (or on course to clear) the concussion protocol that cost him Weeks 14-15; no designation for Week 16 at Baltimore, expected to reclaim majority backfield reps from Sampson/Sanders. See his page. ([CBS Sports](https://www.cbssports.com/fantasy/football/news/browns-quinshon-judkins-clears-concussion-protocol/))
 - 2026-12-12 [injury] Confirmation: a Dec 12 report on the following week still had "no Quinshon Judkins," consistent with the concussion-protocol absence below. See his page. ([Cleveland19](https://www.cleveland19.com/2026/12/12/cleveland-browns-news-rumors-121226-samp-rocket/))
 - 2026-12-13 [injury] RB Quinshon Judkins ruled OUT for Week 14 vs. Atlanta with a concussion (in protocol all week); Dylan Sampson and Raheim "Rocket" Sanders carry the backfield load. See his page. ([Cleveland Browns](https://www.clevelandbrowns.com/news/quinshon-judkins-out-for-week-14-against-the-falcons-injury-report))
 - 2026-11-11 [injury] Full-sweep re-check: the long-flagged "Judkins ankle/fibula" search ambiguity from the Aug 27 bigboard review is resolved — that story is confirmed dated to the Week 16 2025 injury that ended his rookie season, not a new 2026 event. Judkins' live Sleeper status is clear (Active, no designation) as of this sync. See his page.

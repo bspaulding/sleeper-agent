@@ -3,10 +3,11 @@ sleeper_id: '9753'
 name: Zach Charbonnet
 position: RB
 nfl_team: SEA
-last_researched: '2026-12-22'
+last_researched: '2026-12-28'
 ---
 
 ## News
+- 2026-12-23 [injury] New/separate issue from the Nov 29 shoulder below — concussion protocol, knocked out of the Week 15 win over Philadelphia with symptoms; non-participant in the first Week 16 walkthrough, coach Mike Macdonald confirmed he remains in protocol, and he's considered likely (not yet officially confirmed) out for the Christmas Day game vs. the Rams. See team page. ([news.ssbcrack.com](https://news.ssbcrack.com/zach-charbonnet-josh-jobe-miss-seahawks-practice-ahead-of-christmas-showdown-with-rams/), [ClutchPoints](https://clutchpoints.com/nfl/seattle-seahawks/seahawks-mike-macdonald-zach-charbonnet-concussion-update-rams))
 - 2026-11-29ish [injury] Suffered a shoulder injury during the Week 12 game at San Francisco, left the game; X-rays reportedly came back negative. Live Sleeper status still shows Out as of this sweep — no confirmed return date found; this likely explains the current Out tag (gap in page coverage between this and the Sept 21 entry below). Recheck current practice participation before assuming a return. ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/650520/zach-charbonnet-injures-shoulder-in-week-12/))
 - 2026-09-21 [injury] Now eligible to return to practice (PUP 4-game min. now satisfied window opening) — HC Mike Macdonald wants to maximize his practice reps before deciding when he's actually ready to play ([Athlon](https://athlonsports.com/nfl/seattle-seahawks/mike-macdonald-offers-encouraging-update-zach-charbonnet))
 
