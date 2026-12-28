@@ -3,10 +3,11 @@ sleeper_id: '2449'
 name: Stefon Diggs
 position: WR
 nfl_team: WAS
-last_researched: '2026-12-22'
+last_researched: '2026-12-28'
 ---
 
 ## News
+- 2026-12 [injury] First injury flag of the season — listed on Washington's Week 16 injury report with knee and foot issues after the Falcons loss, ahead of a trip to Minnesota. No final game-status designation or practice-participation detail found this sweep; recheck before assuming he plays. ([ClutchPoints](https://clutchpoints.com/nfl/washington-commanders/commanders-news-stefon-diggs-injury-update-falcons-loss))
 - 2026-12 [depth-chart] Clear WR1 role since Terry McLaurin's season-ending Week 6 knee injury — 23 catches/283 yds/2 TD on 34 targets over his last 5 games as of this sweep, a strong, stable target-earner late in the fantasy playoffs push ([SI Commanders](https://www.si.com/nfl/commanders/onsi/commanders-stefon-diggs-usage-rams)).
 - 2026-12 [depth-chart] Jayden Daniels has been back at QB since Week 5 (see his page) with no further injury designations through at least Week 11 — the Mariota-QB headwind from late Sept is resolved and Diggs has had a healthy, stable starting QB for the bulk of the season.
 - 2026-09-21 [depth-chart] Leading Washington's offense in target share (23.8%) and red-zone target share (36.4%) through 2 games, running WR11 in PPG (18.6) — clearly the primary target with Terry McLaurin, now catching passes from Marcus Mariota after Jayden Daniels' elbow injury. ([SI/OnSI](https://www.si.com/onsi/fantasy/injuries/latest-fantasy-football-injury-update-for-jayden-daniels-lowers-ceiling-of-commanders-wide-receivers))
