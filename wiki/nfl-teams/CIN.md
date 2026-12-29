@@ -1,6 +1,6 @@
 ---
 team_code: CIN
-last_researched: '2026-12-28'
+last_researched: '2026-12-29'
 ---
 
 ## News
