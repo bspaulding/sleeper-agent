@@ -3,10 +3,11 @@ sleeper_id: '2449'
 name: Stefon Diggs
 position: WR
 nfl_team: WAS
-last_researched: '2026-12-28'
+last_researched: '2026-12-30'
 ---
 
 ## News
+- 2026-12-30 [injury] Resolves the Week 16 knee/foot flag below — played through it, no game-status designation, but limited to 1 catch for 7 yards in a 17-10 win over Minnesota. Durability worth a check-in next sweep given the lingering practice participation limits (DNP Tue, limited Wed/Thu) even though he didn't miss the game. ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/655379/stefon-diggs-limited-to-one-catch-in-win/))
 - 2026-12 [injury] First injury flag of the season — listed on Washington's Week 16 injury report with knee and foot issues after the Falcons loss, ahead of a trip to Minnesota. No final game-status designation or practice-participation detail found this sweep; recheck before assuming he plays. ([ClutchPoints](https://clutchpoints.com/nfl/washington-commanders/commanders-news-stefon-diggs-injury-update-falcons-loss))
 - 2026-12 [depth-chart] Clear WR1 role since Terry McLaurin's season-ending Week 6 knee injury — 23 catches/283 yds/2 TD on 34 targets over his last 5 games as of this sweep, a strong, stable target-earner late in the fantasy playoffs push ([SI Commanders](https://www.si.com/nfl/commanders/onsi/commanders-stefon-diggs-usage-rams)).
 - 2026-12 [depth-chart] Jayden Daniels has been back at QB since Week 5 (see his page) with no further injury designations through at least Week 11 — the Mariota-QB headwind from late Sept is resolved and Diggs has had a healthy, stable starting QB for the bulk of the season.

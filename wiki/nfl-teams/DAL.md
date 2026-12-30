@@ -1,9 +1,10 @@
 ---
 team_code: DAL
-last_researched: '2026-12-29'
+last_researched: '2026-12-30'
 ---
 
 ## News
+- 2026-12-30 [injury] WR CeeDee Lamb's Week 16 concussion (hard landing vs. Jacksonville, 30-24 loss) resolved in time for the Week 17 Christmas Day win over Washington (30-23) — no lingering designation. See his page.
 - 2026-12-29 [injury] TE Jake Ferguson placed on IR, out for the rest of the 2026 regular season after left knee surgery. See his page. ([Dallas Cowboys](https://www.dallascowboys.com/news/jake-ferguson-to-miss-remainder-of-2026-season-with-knee-injury))
 - 2026-12-11 [injury] WR CeeDee Lamb (ankle) and RB Javonte Williams (ankle) both expected to play Week 15 vs. the Rams (Dec 20) despite nursing injuries; Lamb leads the NFL in receptions and targets through 13 games. See both players' pages. ([Fantasy Footballers](https://www.thefantasyfootballers.com/news/652175/ceedee-lamb-nursing-ankle-injury-should-play-week-15/))
 - 2026-11-08 [injury] TE Jake Ferguson left the Week 9 win over Indianapolis with a left knee injury (helped off, initially called a stinger before reclassification); coach Schottenheimer says he's in line to miss multiple weeks. WR George Pickens is also dealing with a nagging hamstring issue that's clouded his last two weeks of availability amid trade-deadline speculation. See both players' pages. ([Field Level Media](https://fieldlevelmedia.com/news/cowboys-te-jake-ferguson-colts-cb-charvarius-ward-exit-in-third-quarter/), [ClutchPoints](https://clutchpoints.com/nfl/dallas-cowboys/cowboys-week-9-injury-report-vs-colts-george-pickens-nagging-hamstring-issue-clouds-trade-rumors))
